@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyoto Finds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0e0e0e;
+      --surface: #171717;
+      --border:  #2a2a2a;
+      --text:    #e8e4de;
+      --muted:   #5a5a5a;
+      --accent:  #c8b89a;
+      --white:   #f0ece6;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 1.25rem 4rem;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 440px;
+      padding: 4rem 0 2.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .eyebrow {
+      font-size: 0.65rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+    }
+
+    .brand {
+      font-size: 3rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      color: var(--white);
+    }
+
+    .brand em {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    .tagline {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .rule {
+      width: 100%;
+      max-width: 440px;
+      height: 1px;
+      background: var(--border);
+      margin: 0.5rem 0 2rem;
+    }
+
+    .section-label {
+      width: 100%;
+      max-width: 440px;
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 2rem 0 0.75rem;
+    }
+
+    .links {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .link-card:hover {
+      border-color: var(--accent);
+      background: #1e1e1e;
+    }
+
+    .card-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      background: #222;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border);
+    }
+
+    .card-text { flex: 1; }
+
+    .card-title {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--white);
+    }
+
+    .card-sub {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .card-arrow {
+      font-size: 0.75rem;
+      color: var(--accent);
+    }
+
+    .link-card.featured {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .link-card.featured .card-title,
+    .link-card.featured .card-sub,
+    .link-card.featured .card-arrow { color: #0e0e0e; }
+
+    .link-card.featured .card-icon {
+      background: rgba(0,0,0,0.12);
+      border-color: transparent;
+    }
+
+    .link-card.featured:hover {
+      background: #d4c4aa;
+      border-color: #d4c4aa;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      font-size: 0.65rem;
+      color: #383838;
+      letter-spacing: 0.12em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <p class="eyebrow">Curated Fashion</p>
+    <h1 class="brand">Kyoto <em>Finds</em></h1>
+    <p class="tagline">piezas que vale la pena descubrir</p>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- CTA principal -->
+  <div class="links">
+    <a class="link-card featured" href="LINK_PRINCIPAL_SHEIN" target="_blank" rel="noopener">
+      <div class="card-icon">🛍️</div>
+      <div class="card-text">
+        <div class="card-title">Ver todos mis favoritos en SHEIN</div>
+        <div class="card-sub">Colección completa</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Mujer -->
+  <p class="section-label">Mujer</p>
+  <div class="links">
+    <a class="link-card" href="LINK_MUJER_ROPA" target="_blank" rel="noopener">
+      <div class="card-icon">👗</div>
+      <div class="card-text">
+        <div class="card-title">Ropa mujer</div>
+        <div class="card-sub">Outfits completos bajo $30</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+    <a class="link-card" href="LINK_MUJER_ACCESORIOS" target="_blank" rel="noopener">
+      <div class="card-icon">👜</div>
+      <div class="card-text">
+        <div class="card-title">Accesorios mujer</div>
+        <div class="card-sub">Bolsos, joyería y más</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Hombre -->
+  <p class="section-label">Hombre</p>
+  <div class="links">
+    <a class="link-card" href="LINK_HOMBRE_ROPA" target="_blank" rel="noopener">
+      <div class="card-icon">👔</div>
+      <div class="card-text">
+        <div class="card-title">Ropa hombre</div>
+        <div class="card-sub">Streetwear y estilos del momento</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+    <a class="link-card" href="LINK_HOMBRE_ACCESORIOS" target="_blank" rel="noopener">
+      <div class="card-icon">🧢</div>
+      <div class="card-text">
+        <div class="card-title">Accesorios hombre</div>
+        <div class="card-sub">Gorras, cinturones, relojes</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Zapatillas -->
+  <p class="section-label">Zapatillas</p>
+  <div class="links">
+    <a class="link-card" href="LINK_ZAPATILLAS" target="_blank" rel="noopener">
+      <div class="card-icon">👟</div>
+      <div class="card-text">
+        <div class="card-title">Zapatillas originales</div>
+        <div class="card-sub">Estilos que encontré en SHEIN</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Tecnología -->
+  <p class="section-label">Tecnología & Accesorios</p>
+  <div class="links">
+    <a class="link-card" href="LINK_TECH_CELULAR" target="_blank" rel="noopener">
+      <div class="card-icon">📱</div>
+      <div class="card-text">
+        <div class="card-title">Accesorios de celular</div>
+        <div class="card-sub">Cases, cargadores, soportes</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+    <a class="link-card" href="LINK_TECH_GADGETS" target="_blank" rel="noopener">
+      <div class="card-icon">🎧</div>
+      <div class="card-text">
+        <div class="card-title">Gadgets y tech</div>
+        <div class="card-sub">Auriculares, cables, accesorios</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Redes sociales -->
+  <p class="section-label">Sígueme</p>
+  <div class="links">
+    <a class="link-card" href="LINK_PINTEREST" target="_blank" rel="noopener">
+      <div class="card-icon">📌</div>
+      <div class="card-text">
+        <div class="card-title">Pinterest</div>
+        <div class="card-sub">@kyotofinds</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+    <a class="link-card" href="LINK_TIKTOK" target="_blank" rel="noopener">
+      <div class="card-icon">🎵</div>
+      <div class="card-text">
+        <div class="card-title">TikTok</div>
+        <div class="card-sub">@kyotofinds</div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>© 2026 Kyoto Finds &nbsp;·&nbsp; Links de afiliado SHEIN</footer>
+
+</body>
+</html>
